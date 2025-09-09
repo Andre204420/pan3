@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PanelaFácil - Loja Online</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+<style>
+* {margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif;}
+body {background:#f5f5f5;}
+header {display:flex; justify-content:space-between; align-items:center; background:#ff6600; padding:15px 30px; color:white; position:sticky; top:0; z-index:1000;}
+header .logo {font-size:24px; font-weight:bold;}
+header nav a {color:white; margin-left:20px; text-decoration:none; font-weight:bold;}
+header nav a:hover {text-decoration:underline;}
+.banner {background:#ffe5b4; height:350px; display:flex; align-items:center; justify-content:center; text-align:center; flex-direction:column;}
+.banner h1 {font-size:36px; color:#ff6600;}
+.banner p {font-size:18px; margin-top:10px;}
+.produtos {padding:40px 20px; text-align:center;}
+.produtos h2 {font-size:32px; margin-bottom:30px;}
+.grid-produtos {display:flex; flex-wrap:wrap; gap:20px; justify-content:center;}
+.produto {background:white; padding:15px; border-radius:8px; width:280px; box-shadow:0 4px 15px rgba(0,0,0,0.15); display:flex; flex-direction:column; align-items:center;}
+.produto h3 {margin:10px 0; font-size:20px; text-align:center;}
+.produto .preco {color:#ff6600; font-weight:bold; margin-bottom:10px; font-size:18px;}
+button {background:#ff6600; color:white; border:none; padding:10px 15px; cursor:pointer; border-radius:5px; font-size:16px; transition:0.3s;}
+button:hover {background:#e65c00;}
+footer {text-align:center; padding:20px; background:#333; color:white; margin-top:40px;}
+.swiper {width:100%; height:220px; margin-bottom:15px;}
+.swiper-slide img {width:100%; height:220px; object-fit:cover; border-radius:5px;}
+@media(max-width:768px){.grid-produtos{flex-direction:column; align-items:center;}}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">PanelaFácil</div>
+    <nav>
+        <a href="#produtos">Produtos</a>
+        <a href="#promocoes">Promoções</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="banner">
+    <h1>Ofertas Imperdíveis!</h1>
+    <p>Os melhores jogos de panelas com preços incríveis.</p>
+</section>
+
+<section id="produtos" class="produtos">
+    <h2>Nossos Produtos</h2>
+    <div class="grid-produtos">
+
+        <!-- Produto 1 -->
+        <div class="produto">
+            <div class="swiper mySwiper1">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="https://images.unsplash.com/photo-1600185368181-dc8d6f6d0347?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400" alt="Roma Plus"></div>
+                    <div class="swiper-slide"><img src="https://images.unsplash.com/photo-1616627981070-fb8a5d0b4e2b?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400" alt="Roma Plus"></div>
+                    <div class="swiper-slide"><img src="https://images.unsplash.com/photo-1598514982787-5e6b8045b060?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400" alt="Roma Plus"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+            <h3>Jogo Roma Plus 10 peças</h3>
+            <p class="preco">De R$369,80 por <strong>R$159,40</strong></p>
+            <button onclick="comprar('Jogo Roma Plus 10 peças',159.40)">Comprar</button>
+        </div>
+
+        <!-- Produto 2 -->
+        <div class="produto">
+            <div class="swiper mySwiper2">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="https://images.unsplash.com/photo-1617196031768-cd1db8c0b7fa?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400" alt="Panelux"></div>
+                    <div class="swiper-slide"><img src="https://images.unsplash.com/photo-1621609761706-7a78cfbba846?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400" alt="Panelux"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+            <h3>Jogo Panelux Magnific 4 peças</h3>
+            <p class="preco">De R$149,90 por <strong>R$98,70</strong></p>
+            <button onclick="comprar('Jogo Panelux Magnific 4 peças',98.70)">Comprar</button>
+        </div>
+
+        <!-- Produto 3 -->
+        <div class="produto">
+            <div class="swiper mySwiper3">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="https://images.unsplash.com/photo-1617196031767-6f4f7b6d5d3a?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400" alt="Elegan Rosa"></div>
+                    <div class="swiper-slide"><img src="https://images.unsplash.com/photo-1617196031770-b7b1a4a4c6c2?crop=entropy&cs=tinysrgb&fit=max&h=400&w=400" alt="Elegan Rosa"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+            <h3>Jogo Elegan Rosa 8 peças</h3>
+            <p class="preco">De R$158,00 por <strong>R$99,90</strong></p>
+            <button onclick="comprar('Jogo Elegan Rosa 8 peças',99.90)">Comprar</button>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contato">
+    <p>PanelaFácil - Imperatriz-MA | WhatsApp: (99) 99999-9999</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script>
+// Inicializa Swiper para cada produto
+new Swiper(".mySwiper1",{pagination:{el:".swiper-pagination", clickable:true}});
+new Swiper(".mySwiper2",{pagination:{el:".swiper-pagination", clickable:true}});
+new Swiper(".mySwiper3",{pagination:{el:".swiper-pagination", clickable:true}});
+
+// Função de compra
+function comprar(produto, preco){
+    const nome = prompt("Digite seu nome:");
+    const endereco = prompt("Digite seu endereço:");
+    if(!nome || !endereco){alert("Preencha todos os campos!"); return;}
+    alert(`Pedido registrado!\nProduto: ${produto}\nPreço: R$${preco.toFixed(2)}\nNome: ${nome}\nEndereço: ${endereco}\nEm breve entraremos em contato!`);
+}
+</script>
+
+</body>
+</html>
